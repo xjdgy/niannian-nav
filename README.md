@@ -1,5 +1,7 @@
 # 念念小站 · 个人导航站
 
+[中文](README.md) | [English](README.en.md)
+
 透明磨砂玻璃风格的个人导航站：链接导航 + 留言板 + 赏图分享 + 访问统计。
 Node.js 内置模块实现，**零第三方依赖**，不用 `npm install`。
 
@@ -91,22 +93,3 @@ Caddy 会自动申请和续期 HTTPS 证书。
 - 头像 / 背景：替换 `index.html` 里的占位图，或登录后台上传背景
 - 社交图标：侧边栏三个图标的链接改成你自己的
 - 站名 / 站长名 / 签名 / 大标题：后台「管理员设置」里改，不用动代码
-
----
-
-## English
-
-**Niannian Nav** is a frosted-glass personal navigation site: link directory + guestbook + photo gallery + visit stats. Built with Node.js built-ins only — **zero dependencies**, no `npm install`.
-
-Features: categorized searchable links with auto-counted stats, Light/Auto/Dark themes, adjustable background blur & overlay, admin-uploadable background, guestbook with likes, photo gallery, editable announcement/quotes/site name, admin-only visit analytics, hidden admin entry (`Ctrl+Shift+A` or tap the avatar 5 times) with brute-force lockout.
-
-Quick start (Node.js 18+):
-
-```bash
-ADMIN_PASSWORD=your-strong-password node server.js
-# open http://localhost:3000
-```
-
-Data lives in `data.json` and `uploads/` (auto-created, back them up, never commit them). Deploy behind Caddy/Nginx with HTTPS and set `TRUST_PROXY=1`.
-
-Layout inspired by Heluowen Nav and ACG-style sidebars; code is an original implementation. MIT licensed.
