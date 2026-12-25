@@ -4,7 +4,7 @@
 Node.js 内置模块实现，**零第三方依赖**，不用 `npm install`。
 
 
-![念念小站](screenshot.jpg)
+![念念小站](screenshot.png)
 
 ## 功能
 
