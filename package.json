@@ -1,0 +1,10 @@
+{
+  "name": "niannian-nav",
+  "version": "1.0.0",
+  "description": "磨砂玻璃个人导航站，零依赖 Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}
